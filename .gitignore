@@ -1,0 +1,18 @@
+# Audit reports (test artifacts)
+audit-report.json
+multi-model-audit-report.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
